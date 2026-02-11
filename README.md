@@ -27,5 +27,5 @@ Currently preparing for admission to French Engineering Schools (Grandes Écoles
 
 ---
 
-### 📊 GitHub Stats
-![Mes Stats](https://github-readme-stats.vercel.app/api?username=OthmaneBahri&show_icons=true&theme=radical)
+### 💻 My Stats
+![Mes Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=OthmaneBahri&show_icons=true&theme=radical)
