@@ -1,9 +1,9 @@
 ### Hi there, I'm Bahri Othmane ! 👋
 
-I am a **Computer Science Student (L2)** passionate about **Software Engineering** and **Embedded Systems**.
+I am a **Computer Science Student (L2)** passionate about **Software Engineering** and **Cybersecurity**.
 Currently preparing for admission to French Engineering Schools (Grandes Écoles).
 
-*Je suis étudiant en L2 Informatique, passionné par le **Génie Logiciel** et les **Systèmes Embarqués**. Je prépare actuellement mon entrée en École d'Ingénieur.*
+*Je suis étudiant en L2 Informatique, passionné par le **Génie Logiciel** et la **Cybersécurité**. Je prépare actuellement mon entrée en École d'Ingénieur.*
 
 ---
 
