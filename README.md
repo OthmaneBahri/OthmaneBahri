@@ -1,31 +1,87 @@
-### Hi there, I'm Bahri Othmane ! 👋
+<p align="center">
+  <img src="assets/banner.png" alt="Othmane Bahri — L3 Informatique · Bordeaux · Software & Cybersecurity" width="100%" />
+</p>
 
-I am a **Computer Science Student (L2)** passionate about **Software Engineering** and **Cybersecurity**.
-Currently preparing for admission to French Engineering Schools (Grandes Écoles).
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3400&pause=1100&color=34D399&center=true&vCenter=true&width=720&lines=%24+whoami+%E2%86%92+Othmane+Bahri;L3+Informatique+%40+Bordeaux+%C2%B7+Objectif+%C3%89cole+d%27Ing%C3%A9nieur;Software+Engineering+%C2%B7+Cybersecurity+%C2%B7+Mobile+%26+Systems;Building+AyaFlow+%E2%80%94+Privacy-First+React+Native+App" alt="Othmane Bahri — L3 Informatique Bordeaux — Software Engineering & Cybersecurity" />
+</p>
 
-*Je suis étudiant en L2 Informatique, passionné par le **Génie Logiciel** et la **Cybersécurité**. Je prépare actuellement mon entrée en École d'Ingénieur.*
-
----
-
-### 🛠️ Technical Stack
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) |
-| **Web** | ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white) |
-| **Hardware** | ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=arduino&logoColor=white) |
-| **Tools** | ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black) ![VS Code](https://img.shields.io/badge/-VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white) |
+<p align="center">
+  <a href="https://othmanebahri.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=githubpages&logoColor=071410&labelColor=0D1526" alt="Portfolio" /></a>
+  <a href="mailto:bahriothmane06800@gmail.com"><img src="https://img.shields.io/badge/E--mail-F59E0B?style=for-the-badge&logo=gmail&logoColor=071410&labelColor=0D1526" alt="E-mail" /></a>
+  <a href="https://github.com/OthmaneBahri/AyaFlow"><img src="https://img.shields.io/badge/Featured_%C2%B7_AyaFlow-14533C?style=for-the-badge&logo=expo&logoColor=FFFFFF&labelColor=0D1526" alt="AyaFlow" /></a>
+</p>
 
 ---
 
-### 🔭 Featured Projects
+### `> about_me`
 
-* 🎮 **Embedded Reflex Game** - *C++ / Arduino Hardware System*
-* 🧠 **Smart Nim AI** - *Game Theory & Algorithms (Python)*
-* ⚔️ **Terminal RPG Engine** - *Object-Oriented Architecture (Python)*
-* 📖 **Literature Hangman** - *Web App & Data Parsing (JS/HTML)*
+```python
+othmane = {
+    "name": "Othmane Bahri",
+    "location": "Bordeaux, France",
+    "education": "Licence 3 Informatique (B.Sc. Computer Science)",
+    "objective": "Admission en École d'Ingénieur · Engineering School Track",
+    "focus": ["Software Engineering", "Cybersecurity", "Mobile & Embedded Systems"],
+    "currently_building": "AyaFlow — Hands-free, privacy-first Quran audio app (React Native / Expo)",
+    "languages": ["Français", "English"],
+}
+```
 
 ---
 
-### 💻 My Stats
-![Mes Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=OthmaneBahri&show_icons=true&theme=radical)
+### `> ls ./mobile`
+
+| Projet / Project | Description (FR / EN) | Stack |
+| :--- | :--- | :--- |
+| [**AyaFlow**](https://github.com/OthmaneBahri/AyaFlow) | Application mobile mains-libres d'écoute du Coran verset par verset : lecture arrière-plan, écran verrouillé, signaux de transition configurables, HTTPS strict, 0 pub & 0 pistage · *Hands-free, privacy-first Quran audio player with lock-screen controls & HTTPS-only APIs* | React Native · Expo SDK 58 · `expo-audio` · REST API |
+
+### `> ls ./systems-embedded`
+
+| Projet / Project | Description (FR / EN) | Stack |
+| :--- | :--- | :--- |
+| [**Tape-Taupe**](https://github.com/OthmaneBahri/Tape-Taupe) | Borne réflexe électronique sur Arduino Mega 2560 : 6 boutons arcade pull-down, 6 LEDs, LCD I2C, buzzer actif, logique non bloquante `millis()` & mode piège · *Embedded Whac-A-Mole hardware & C++ firmware* | C++ · Arduino Mega 2560 · I2C LCD · Electronics |
+| [**Terminal-RPG-Engine**](https://github.com/OthmaneBahri/Terminal-RPG-Engine) | Moteur Rogue-like en terminal 100 % POO : génération procédurale de donjons, combat au tour par tour, magie, faim et inventaire · *Object-oriented ASCII Rogue-like engine* | Python 3 · OOP · Procedural TUI |
+
+### `> ls ./algorithms-web`
+
+| Projet / Project | Description (FR / EN) | Stack |
+| :--- | :--- | :--- |
+| [**Strategic-Matchstick-Engine**](https://github.com/OthmaneBahri/Strategic-Matchstick-Engine) | Jeu de Nim interactif doté d'une IA imbattable (théorème de Sprague-Grundy, MEX + XOR, mémoïsation `@lru_cache`) et animations Turtle · *Optimal Game Theory AI & procedural animations* | Python 3 · Game Theory · Memoization · Turtle |
+| [**Hangman-Game**](https://github.com/OthmaneBahri/Hangman-Game) · [▶ Demo](https://othmanebahri.github.io/Hangman-Game/) | SPA du Pendu parsant dynamiquement *Les Misérables* de Victor Hugo via `fetch`, potence SVG animée et support clavier complet · *Dynamic corpus parser SPA with live GitHub Pages demo* | JavaScript ES6 · HTML5 / SVG · CSS3 |
+| [**portfolio**](https://github.com/OthmaneBahri/portfolio) · [🌐 Live](https://othmanebahri.github.io/portfolio/) | Portfolio bilingue FR/EN interactif avec constellation Canvas, filtres de projets, parcours et contact sans tracker · *Bilingual static portfolio hosted on GitHub Pages* | HTML5 · CSS3 · JavaScript · GitHub Pages |
+
+---
+
+### `> cat education`
+
+| Période / Period | Formation / Program | Focus |
+| :--- | :--- | :--- |
+| **2026 – Présent** | **Licence 3 Informatique — Bordeaux** | Génie logiciel, algorithmique, systèmes & réseaux, cybersécurité · *Préparation Écoles d'Ingénieur* |
+| **2024 – 2025** | **Licence 2 Informatique** | POO avancée, systèmes embarqués Arduino/C++, théorie des jeux |
+| **2023 – 2024** | **Licence 1 Informatique** | Fondamentaux algorithmiques, structures de données, développement web & Linux |
+
+---
+
+### `> stack --list`
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,java,react,html,css,linux,bash,git,github,githubactions,arduino,vscode&perline=15&theme=dark" alt="Python, C++, C, JavaScript, Java, React Native, HTML, CSS, Linux, Bash, Git, GitHub, GitHub Actions, Arduino, VS Code" />
+</p>
+
+**Engineering & Security Focus:** Clean Architecture · Privacy by Design · HTTPS & Minimal Permissions · Object-Oriented Design · Algorithmic Optimization · Embedded Systems
+
+---
+
+### `> git log --graph`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OthmaneBahri/OthmaneBahri/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/OthmaneBahri/OthmaneBahri/output/github-snake.svg" alt="GitHub contribution snake animation" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,55:0f3d2e,100:10b981&height=95&section=footer" alt="" />
+</p>
