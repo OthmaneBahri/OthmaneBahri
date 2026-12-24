@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3400&pause=1100&color=34D399&center=true&vCenter=true&width=720&lines=%24+whoami+%E2%86%92+Othmane+Bahri;L3+Informatique+%40+Bordeaux+%C2%B7+Objectif+%C3%89cole+d%27Ing%C3%A9nieur;Software+Engineering+%C2%B7+Cybersecurity+%C2%B7+Mobile+%26+Systems;Building+AyaFlow+%E2%80%94+Privacy-First+React+Native+App" alt="Othmane Bahri — L3 Informatique Bordeaux — Software Engineering & Cybersecurity" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3400&pause=1100&color=34D399&center=true&vCenter=true&width=720&lines=%24+whoami+%E2%86%92+Othmane+Bahri;L3+Informatique+%40+Bordeaux+%C2%B7+Objectif+%C3%89cole+d%27Ing%C3%A9nieur;Software+Engineering+%C2%B7+Mobile+%C2%B7+Browser+Extensions+%C2%B7+Systems;Building+AyaFlow+%26+AmaCompta+%E2%80%94+Privacy-First+Apps" alt="Othmane Bahri — L3 Informatique Bordeaux" />
 </p>
 
 <p align="center">
@@ -22,19 +22,23 @@ othmane = {
     "location": "Bordeaux, France",
     "education": "Licence 3 Informatique (B.Sc. Computer Science)",
     "objective": "Admission en École d'Ingénieur · Engineering School Track",
-    "focus": ["Software Engineering", "Cybersecurity", "Mobile & Embedded Systems"],
-    "currently_building": "AyaFlow — Hands-free, privacy-first Quran audio app (React Native / Expo)",
+    "focus": ["Software Engineering", "Mobile & Web Extensions", "Systems & Algorithms"],
+    "currently_building": [
+        "AyaFlow — Hands-free, privacy-first Quran audio app (React Native / Expo)",
+        "AmaCompta — 100% local Chrome/Edge MV3 accounting extension (TypeScript / Vite)",
+    ],
     "languages": ["Français", "English"],
 }
 ```
 
 ---
 
-### `> ls ./mobile`
+### `> ls ./apps-extensions`
 
 | Projet / Project | Description (FR / EN) | Stack |
 | :--- | :--- | :--- |
-| [**AyaFlow**](https://github.com/OthmaneBahri/AyaFlow) | Application mobile mains-libres d'écoute du Coran verset par verset : lecture arrière-plan, écran verrouillé, signaux de transition configurables, HTTPS strict, 0 pub & 0 pistage · *Hands-free, privacy-first Quran audio player with lock-screen controls & HTTPS-only APIs* | React Native · Expo SDK 58 · `expo-audio` · REST API |
+| [**AyaFlow**](https://github.com/OthmaneBahri/AyaFlow) | Application mobile mains-libres d'écoute du Coran verset par verset : thème sombre émeraude/or, lecture arrière-plan, écran verrouillé, signaux configurables, HTTPS strict, 0 pub & 0 pistage · *Hands-free, privacy-first Quran audio player* | React Native · Expo SDK 58 · `expo-audio` · REST API |
+| [**AmaCompta**](https://github.com/OthmaneBahri/AmaCompta) | Extension Chrome / Edge (Manifest V3) 100 % locale : nettoyeur CSV anti-injection de formules, collecteur séquentiel de factures PDF avec validation `%PDF-` et 8 suites de tests Vitest · *Local-first MV3 accounting & PDF invoice extension* | TypeScript · Chrome MV3 · Vite · Tailwind · Vitest |
 
 ### `> ls ./systems-embedded`
 
@@ -57,7 +61,7 @@ othmane = {
 
 | Période / Period | Formation / Program | Focus |
 | :--- | :--- | :--- |
-| **2026 – Présent** | **Licence 3 Informatique — Bordeaux** | Génie logiciel, algorithmique, systèmes & réseaux, cybersécurité · *Préparation Écoles d'Ingénieur* |
+| **2026 – Présent** | **Licence 3 Informatique — Bordeaux** | Génie logiciel, algorithmique, systèmes & réseaux · *Préparation Écoles d'Ingénieur* |
 | **2024 – 2025** | **Licence 2 Informatique** | POO avancée, systèmes embarqués Arduino/C++, théorie des jeux |
 | **2023 – 2024** | **Licence 1 Informatique** | Fondamentaux algorithmiques, structures de données, développement web & Linux |
 
@@ -66,10 +70,10 @@ othmane = {
 ### `> stack --list`
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,java,react,html,css,linux,bash,git,github,githubactions,arduino,vscode&perline=15&theme=dark" alt="Python, C++, C, JavaScript, Java, React Native, HTML, CSS, Linux, Bash, Git, GitHub, GitHub Actions, Arduino, VS Code" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,ts,js,java,react,vite,tailwind,vitest,html,css,linux,bash,git,github,githubactions,arduino,vscode&perline=15&theme=dark" alt="Python, C++, C, TypeScript, JavaScript, Java, React Native, Vite, Tailwind CSS, Vitest, HTML, CSS, Linux, Bash, Git, GitHub, GitHub Actions, Arduino, VS Code" />
 </p>
 
-**Engineering & Security Focus:** Clean Architecture · Privacy by Design · HTTPS & Minimal Permissions · Object-Oriented Design · Algorithmic Optimization · Embedded Systems
+**Engineering Focus:** Clean Architecture · Privacy by Design · Chrome Manifest V3 · Unit Testing (Vitest) · Object-Oriented Design · Algorithmic Optimization · Embedded Systems
 
 ---
 
